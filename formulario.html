@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario</title>
+  </head>
+  <body>
+    <header>
+      <h1>Formulario de contacto</h1>
+      <h2>Tus datos estan protegidos</h2>
+    </header>
+    <nav>
+      <a href="./index.html">Inicio</a>
+      <a href="">Registrarse</a>
+      <a href="">Biografia</a>
+    </nav>
+    <hr />
+    <section>
+      <form>
+        <p>
+          <label>Genero</label><br />
+          <label>
+            <input type="radio" name="Genero" value="Masculino" />
+            Masculino
+          </label>
+          <label>
+            <input type="radio" name="Genero" value="Femenino" />
+            Femenino
+          </label>
+          <label>
+            <input type="radio" name="Genero" value="Indefinido" />
+            Indefinido
+          </label>
+        </p>
+
+        <p>
+          <label>Primer Nombre</label><br />
+          <input type="text" name="primer_nombre" />
+        </p>
+        <p>
+          <label>Apellido</label><br />
+          <input type="text" name="apellido" />
+        </p>
+        <p>
+          <label>Telefono</label><br />
+          <input type="tel" name="telefono" />
+        </p>
+
+        <p>
+          <label>Contraseña</label><br />
+          <input type="password" name="contraseña" />
+        </p>
+        <p>
+          <label>País</label><br />
+          <select>
+            <option>China</option>
+            <option>Brasil</option>
+            <option>Argentina</option>
+            <option>EEUU</option>
+            <option>Puerto RIco</option>
+          </select>
+        </p>
+
+        <p>
+          <label>
+            <input type="checkbox" value="terminos" />
+            Acepto terminos y condiciones <a href="/terminos">terminos</a>
+          </label>
+        </p>
+
+        <p>
+          <button>Enviar</button>
+          <button type="reset">Resetear formulario</button>
+        </p>
+      </form>
+    </section>
+  </body>
+</html>
